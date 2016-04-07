@@ -1,14 +1,6 @@
 ## Setup
 
-- create a `debug.properties` file at the root of the repository
-- add your [Parse](https://parse.com/) project credentials
-
-```
-parseApplicationId=XXXXXX
-parseClientSecret=XXXXXX
-```
-
-- sync with Gradle
+Install Android Studio 2.0+ - learn more about it [here](http://android-developers.blogspot.com/2016/04/android-studio-2-0.html).
 
 ## Building
 
